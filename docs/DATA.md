@@ -2,6 +2,33 @@
 
 发布版提供代码、配置、输入校验值和汇总统计。使用原始工作负载复跑需要自行取得相应数据的使用权。未提供逐单轨迹、历史训练权重或第三方模型。不要把原始数据、试验生成的订单或报价推入版本库。
 
+## 从魔搭恢复已验证的数据
+
+使用有权读取[私有数据集](https://www.modelscope.cn/datasets/zjhfdu/compute-power-arena-data)的魔搭账号。GitHub 和魔搭分别授权。在全新仓库根目录激活 Python 3.11 或更高版本的虚拟环境。用 `requirements-arena.txt` 安装算电仿真依赖。下面使用本次验证的魔搭 SDK 版本。
+
+```bash
+python -m pip install -r requirements-arena.txt 'modelscope==1.34.0' 'setuptools<81'
+python - <<'PYTHON'
+from getpass import getpass
+from modelscope.hub.snapshot_download import dataset_snapshot_download
+
+dataset_snapshot_download(
+    'zjhfdu/compute-power-arena-data',
+    local_dir='../compute-power-arena-data',
+    token=getpass('魔搭 SDK 令牌，已登录可直接回车 > ') or None,
+    max_workers=4,
+)
+PYTHON
+python ../compute-power-arena-data/prepare.py --verify-only
+python ../compute-power-arena-data/prepare.py --repo .
+```
+
+在交互终端输入[魔搭 SDK 令牌](https://modelscope.cn/my/myaccesstoken)。不要把令牌写进脚本、对话或版本库。数据集含 Kestrel 提取表、Kestrel 的预处理表及十份 D 组输入、NSW1 五分钟序列、说明、准备脚本和校验清单。共 17 个项目文件，`--verify-only` 校验其中的 14 个数据文件。
+
+最后一条命令会从 [Alibaba 作者仓库固定版本](https://github.com/alibaba/clusterdata/tree/3858992ca41bf92082e6d6522ddf0bebd14e838b/cluster-trace-v2026-spot-gpu) 获取原表，按 SHA-256 校验，再调用仓库的 `release_inputs.py`。已有同版本原表时，可给最后一条命令追加 `--alibaba /path/to/job_info_df.csv`。脚本会优先复用目标目录中已匹配的原表，遇到不同的已有文件会停止。完成后确认输出含 `Verified both sources and all 20 paired D inputs.`。
+
+通过这条路径恢复后，可跳过第 1、2 节。从仓库根目录运行 `source coupled/benchmark_v2/env.sh`，再执行第 3 节的短回放。若已有全部原始输入，直接从第 1 节开始，无需魔搭。
+
 ## 1. 准备三类输入
 
 以下路径从仓库根目录计算。先按根目录 README 安装依赖，使用 Linux 和 Bash，在干净副本中运行。
@@ -12,7 +39,7 @@
 | `data/raw/job_info_df.csv` | [Alibaba Spot GPU](https://github.com/alibaba/clusterdata/tree/master/cluster-trace-v2026-spot-gpu)。取 Spot、A100-SXM4-80GB、单卡、单实例 | 466,867 行中保留 14,514 行 |
 | `coupled/arena_time/aemo_5min.csv` 或下一节的本地 ZIP 目录 | [AEMO NEM 数据](https://www.aemo.com.au/energy-systems/electricity/national-electricity-market-nem/data-nem) 2025 年 1 至 6 月 NSW1 的五分钟电价及负荷 | 52,128 个时段，列为 `start,RRP,TOTALDEMAND` |
 
-**Kestrel 文件是既有工程的二次提取表。** 联系原数据持有人取得同一版本。开放平台的整包下载不能直接改名使用。原来的提取、编号过程未随本项目交付。对照 [源表元数据](../coupled/arena_data_v3/data/sources.json) 检查两张表的文件名和 SHA-256。编号、行序或 CSV 编码改变都可能导致匹配失败。如果只有其他版本，应单独登记新的数据版本并重新验证，不能把偏离的结果当作原实验复现。
+**Kestrel 文件是既有工程的二次提取表。** 已获授权的成员可从上述魔搭数据集取得同一版本。开放平台的整包下载不能直接改名使用。原来的提取、编号过程未随本项目交付。对照 [源表元数据](../coupled/arena_data_v3/data/sources.json) 检查两张表的文件名和 SHA-256。编号、行序或 CSV 编码改变都可能导致匹配失败。如果只有其他版本，应单独登记新的数据版本并重新验证，不能把偏离的结果当作原实验复现。
 
 - Kestrel 还需要 `sample_no, submit_utc, end_utc, req_limit_s, runtime_s, processors_req, qos`。历史完成时间只用于判断报告当时是否已经可见。申报时限不等于 SLA。
 - Alibaba 还需要 `job_name, submit_time, duration, cpu_request, organization`。`duration` 作为仿真的参考占用秒数，连续、单机、不可抢占是本项目假设。缺少可靠申报时限。

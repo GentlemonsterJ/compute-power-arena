@@ -2,7 +2,7 @@
 
 **四家独立 GPU 算力中心如何竞价、履约和用电？** 这个项目用 Kestrel H100 和 Alibaba Spot A100 的作业记录驱动两个独立市场。每家中心有自己的资源、客户、队列和账本。四家既能竞争公共订单，也能把已经签约的本地订单委托给同行。
 
-[最新单中心实验](coupled/experiment_a/README.md) · [模型和方法](docs/METHODS.md) · [数据与回放](docs/DATA.md) · [指标与结果](docs/RESULTS.md) · [发布范围](docs/RELEASE.md)
+[新服务器会话交接](SESSION_HANDOFF.md) · [最新单中心实验](coupled/experiment_a/README.md) · [模型和方法](docs/METHODS.md) · [数据与回放](docs/DATA.md) · [指标与结果](docs/RESULTS.md) · [发布范围](docs/RELEASE.md)
 
 ## 用哪组结果回答问题
 
@@ -29,7 +29,7 @@ make verify
 - `make demo` 在 8 笔合成订单上运行报价、资源校验、反向一价拍卖、电网计算与结算。预期成交 7 笔，另 1 笔无人参与。示例固定候选开工时段，便于复核。
 - `make verify` 对账历史实验 A 的 560 条回放汇总、2,240 份中心账本及 24 个利润差区间，并核对 V6 的 28 条曲线终值。
 - `make test-arena` 运行无需历史数据的算电与竞价测试。装有 C++17 编译器时，`make check` 还会编译早期市场模拟器，运行其单元测试并检查结果表。
-- 使用真实工作负载时，请按[数据指南](docs/DATA.md)准备本地输入，先做短回放。历史版本部分脚本依赖原实验日志或训练权重，具体边界见[发布说明](docs/RELEASE.md)。
+- 使用真实工作负载时，请按[数据指南](docs/DATA.md)从[魔搭私有数据集](https://www.modelscope.cn/datasets/zjhfdu/compute-power-arena-data)恢复输入，先做短回放。历史版本部分脚本依赖原实验日志或训练权重，具体边界见[发布说明](docs/RELEASE.md)。
 
 ## 从一次单中心实验开始
 
