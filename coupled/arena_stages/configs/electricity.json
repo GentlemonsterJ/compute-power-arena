@@ -1,0 +1,12 @@
+{
+  "replicas": 32,
+  "reference_demand_mw": 8000.0,
+  "conventional_fraction": 0.50,
+  "headroom": {"loose": 1.40, "mid": 0.85, "tight": 0.60, "peak": 0.30},
+  "peaker_cost_multiple": 1.50,
+  "emergency_cost_multiple": 3.00,
+  "peaker_capacity_multiple": 2.0,
+  "spur_capacity_multiple": 4.0,
+  "feeder_x_pu": 0.08,
+  "spur_x_pu": 0.03
+}

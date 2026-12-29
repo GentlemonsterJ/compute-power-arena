@@ -1,0 +1,16 @@
+{
+ "budget_hours": 24, "flat_aud_per_mwh":75.0, "auction_cost": 0.01,
+ "bandwidth_Mbps":1000, "rtt_s":0.04, "transfer_aud_GB":[0.015,0.015,0.015,0.015],
+ "disclose":{"winner":true,"price":true,"window":true,"registered":true},
+ "cold_price":75.0, "cold_demand":8000, "residual_floor":1,
+ "offer_prices":[0.02,0.04,0.06,0.08,0.10,0.14,0.20,0.30],
+ "offer_times":["earliest","cheapest","latest"], "markup":0.25,
+ "prior_success":0.5, "prior_trials":4, "prior_price":0.08,
+ "belief_prior":[0.5,0.5], "model_cheap_prob":[0.82,0.28], "withdraw":0.08,
+ "accept_ceiling":[0.06,0.30], "high_reserve_prob":0.6,
+ "forecast_other_mw":{"H100":0.012,"A100-SXM4-80GB":0.002},
+ "forecast_increment_mw":{"H100":0.00060,"A100-SXM4-80GB":0.00034},
+ "opportunity_aud_per_hour":0.02,"delivery_hazard":0.05,
+ "ewa":{"rho":0.9,"phi":0.8,"lambda":1.0,"initial":10.0},
+ "real":{"datasets":["kestrel","alibaba"],"hours":168,"offset":0,"tail":48,"seeds":[101,102,103,104,105],"workers":24}
+}

@@ -1,0 +1,2 @@
+-r ../benchmark_v2/requirements.txt
+pytest==8.4.1

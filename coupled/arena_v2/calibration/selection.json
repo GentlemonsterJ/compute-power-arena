@@ -1,0 +1,36 @@
+{
+  "kestrel": {
+    "selected": {
+      "est": "cond50",
+      "reserve": "conditional_75"
+    },
+    "source_sha256": "9c7daa5c1ea6012492192229b705246c641973670e347375c115bfd17d5791a7",
+    "validation": [
+      96,
+      192
+    ],
+    "freeze": 264,
+    "evaluation_offsets": [
+      288,
+      552
+    ],
+    "original_hours": 168
+  },
+  "alibaba": {
+    "selected": {
+      "est": "knn",
+      "reserve": "global_75"
+    },
+    "source_sha256": "8f81c65045d4d4cf42019442ad05b02627661626cbfa94b724a3ec0cb424e81b",
+    "validation": [
+      336,
+      1080
+    ],
+    "freeze": 1296,
+    "evaluation_offsets": [
+      1320,
+      2160
+    ],
+    "original_hours": 336
+  }
+}

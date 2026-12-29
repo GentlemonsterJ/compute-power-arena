@@ -1,0 +1,13 @@
+offset,method,flag,week_mean,total
+288,NDANE,problem,9.6,48.0
+288,P2P-CSM,problem,0.2,1.0
+288,P2P-Local,problem,0.0,0.0
+552,NDANE,problem,22.8,114.0
+552,P2P-CSM,problem,4.6,23.0
+552,P2P-Local,problem,0.0,0.0
+1320,NDANE,problem,0.6,3.0
+1320,P2P-CSM,problem,0.0,0.0
+1320,P2P-Local,problem,0.0,0.0
+2160,NDANE,problem,0.0,0.0
+2160,P2P-CSM,problem,0.0,0.0
+2160,P2P-Local,problem,0.0,0.0

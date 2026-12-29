@@ -1,0 +1,13 @@
+{
+  "target": 0.75,
+  "caps": null,
+  "shares": [0.4, 0.3, 0.2, 0.1],
+  "rotation_hours": 0,
+  "output_fraction": 0.10,
+  "rate_aud_per_gpu_hour": 1.0,
+  "slack_hours": 4.0,
+  "grace_hours": 24.0,
+  "late_cap_fraction": 1.0,
+  "termination_fraction": 1.25,
+  "source_seed": 101
+}

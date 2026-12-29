@@ -1,0 +1,10 @@
+{
+  "arm":"D", "owners":[0.4,0.3,0.2,0.1], "mobility":0.65, "target":0.75,
+  "hours":168, "warm":24, "tail":192, "horizon":24, "step_hours":1, "dispatch_minutes":15,
+  "methods":["NDANE","P2P-CSM","P2P-Local"], "seeds":[101,102,103,104,105],
+  "windows":{"kestrel":[288,552],"alibaba":[1320,2160]},
+  "max_history_days":4, "residual_floor_h":1.0, "delay_rounding":0.5,
+  "plan_mode":"hourly rolling, apply first hour only",
+  "settle":"customer accrual at arrival, penalty at settlement, successful seller locked bid times contract GPU-hours, no auction",
+  "currency":"AUD", "price_unit":"AUD/MWh", "transfer_unit":"AUD/GB"
+}

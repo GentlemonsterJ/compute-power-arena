@@ -1,0 +1,1 @@
+{"prob":[0.2,0.5,0.3],"names":["Urgent","Standard","Flexible"],"price":[1.5,1,0.70],"wait":[1,4,12],"grace":[8,24,36],"late":[1.20,1,0.60],"termination":[1.60,1.25,0.85],"billing_quantum_h":0.25,"reserve":"q85","class_stream":27911,"base_aud_per_h":1.0}

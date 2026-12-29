@@ -1,0 +1,182 @@
+{
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112
+  ],
+  "markets": [
+    "coop",
+    "1000",
+    "1100",
+    "1110",
+    "1111",
+    "0000",
+    "0100",
+    "0110",
+    "0111"
+  ],
+  "pressure_capacity_factor": {
+    "low": 2,
+    "medium": 1,
+    "high": 0.5
+  },
+  "capacity_per_dc": {
+    "alibaba": {
+      "A100-SXM4-80GB": 8
+    },
+    "kestrel": {
+      "H100": 52
+    },
+    "seren": {
+      "Seren": 52
+    },
+    "kalos": {
+      "Kalos": 2
+    },
+    "ali_mixed": {
+      "A100-SXM4-80GB": 32,
+      "A800-SXM4-80GB": 8,
+      "A10": 8,
+      "GPU-series-1": 8,
+      "GPU-series-2": 10,
+      "H800": 8
+    }
+  },
+  "history": {
+    "report_delay_s": 86400,
+    "min_samples": 32,
+    "default_s": 3600,
+    "quantile": 0.85,
+    "max_s": 86400,
+    "window": 4096
+  },
+  "contract": {
+    "priority_prob": [
+      0.42,
+      0.31,
+      0.27
+    ],
+    "base": [
+      200,
+      300,
+      400,
+      500
+    ],
+    "spread": [
+      30,
+      60,
+      90,
+      150
+    ],
+    "prob": [
+      0.4,
+      0.3,
+      0.2,
+      0.1
+    ],
+    "clip": [
+      0,
+      2000
+    ],
+    "price_factor": [
+      1,
+      3
+    ],
+    "penalty_factor": [
+      1,
+      3
+    ],
+    "default_factor": [
+      1,
+      2
+    ],
+    "flex": 2,
+    "slack_s": 300,
+    "flex_distributions": [
+      [
+        3600,
+        600,
+        2000,
+        7200
+      ],
+      [
+        1200,
+        300,
+        300,
+        2000
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "energy": {
+    "idle_w": 20,
+    "dynamic_w": 140,
+    "base_fraction": 0.8,
+    "amplitude": 0.2,
+    "trace_floor": 0.45,
+    "cities": [
+      "Canberra",
+      "Dubai",
+      "Paris",
+      "Sao_Paulo"
+    ]
+  },
+  "cpu_per_gpu": 32,
+  "retry_s": 3600,
+  "hourly_step_s": 3600,
+  "heterogeneous": {
+    "capacity": [
+      1.4,
+      1.1,
+      0.9,
+      0.6
+    ],
+    "speed": [
+      1.2,
+      1,
+      0.9,
+      0.8
+    ],
+    "reserved_fraction": [
+      0.1,
+      0,
+      0.2,
+      0.25
+    ],
+    "sku_rotation": true
+  },
+  "synthetic_fields": [
+    "priority",
+    "due_time",
+    "deadline",
+    "min_price",
+    "max_price",
+    "penalty",
+    "requested_runtime (except Kestrel)",
+    "operator",
+    "local reserve",
+    "speed",
+    "GPU family for Acme (pool label only)",
+    "energy scaling"
+  ],
+  "calibration": {
+    "target": 0.7,
+    "mean_speed": 0.77,
+    "minimum": 2,
+    "minimum_mixed": 8
+  }
+}

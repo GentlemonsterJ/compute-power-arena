@@ -1,0 +1,11 @@
+{
+  "name":"IEEE33_residual_import_and_four_service_connections",
+  "shared_firm_fraction":0.60,
+  "branch_firm_fraction":0.80,
+  "shared_premium_at_rating_AUD_MWh":120.0,
+  "branch_premium_at_rating_AUD_MWh":180.0,
+  "engineering_assumptions":"Grid-connected reserve resources bear NSW1 opportunity cost plus a convex incremental premium. Firm import of each DC is idle plus the branch fraction of its rated incremental power. Common firm import is original background plus idle plus the shared fraction of fleet rated incremental power.",
+  "gs_tolerance_MW":1e-8,
+  "max_outer":40,
+  "ieee33_safety_tolerance":1e-8
+}

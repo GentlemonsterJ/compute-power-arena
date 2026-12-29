@@ -1,0 +1,213 @@
+{
+  "check30": {
+    "iw": [
+      110,
+      135,
+      120,
+      100
+    ],
+    "batch": [
+      12,
+      20,
+      15,
+      10
+    ]
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "shares": {
+    "A": [
+      25,
+      25,
+      25,
+      25
+    ],
+    "B": [
+      40,
+      30,
+      20,
+      10
+    ],
+    "C": [
+      55,
+      25,
+      15,
+      5
+    ],
+    "D": [
+      55,
+      25,
+      15,
+      5
+    ]
+  },
+  "targets": [
+    0.5,
+    0.75,
+    0.9
+  ],
+  "capacity_weights": [
+    0.28,
+    0.26,
+    0.24,
+    0.22
+  ],
+  "kestrel": {
+    "days": 31,
+    "offset_s": 9728,
+    "tdp_kW": 0.7,
+    "idle_gpu_kW": 0.075
+  },
+  "alibaba": {
+    "days": 157,
+    "offset_s": 0,
+    "tdp_kW": 0.4,
+    "idle_gpu_kW": 0.05
+  },
+  "tail_days": 2,
+  "pue": [
+    1.2,
+    1.28,
+    1.33,
+    1.17
+  ],
+  "active_tdp": 0.8,
+  "it_per_card_kW": 0.075,
+  "aud_per_contract_unit": 0.01,
+  "migration_fraction": 0.65,
+  "data_GB": [
+    1,
+    12
+  ],
+  "aud_GB": 0.015,
+  "bandwidth_Mbps": 1000,
+  "rtt_s": 0.04,
+  "cold_rrp": 75,
+  "cold_demand": 8000,
+  "history_days": 4,
+  "region": "NSW1",
+  "base30_MW_at_10000": 175,
+  "base33_MW_at_10000": 2.15,
+  "price30_scale": 18,
+  "buses30": [
+    4,
+    13,
+    17,
+    24
+  ],
+  "buses33": [
+    20,
+    5,
+    33,
+    24
+  ],
+  "power_factor_tangent": 0.15,
+  "admm": {
+    "rho": 0.15,
+    "limit": 100000,
+    "tol": 2e-05,
+    "qty_tol": 0.0001,
+    "reg": 0.06,
+    "queue_value": 0.8,
+    "gb_per_h": 6,
+    "edge_cap": 6,
+    "outer_tol_MW": 1e-06,
+    "outer_max": 60
+  },
+  "nd": {
+    "W": 1e-10,
+    "M": 1e-10,
+    "alphaP": 1.2,
+    "alphaV": 1.8,
+    "eps": 1e-06,
+    "outer_eps": 0.001,
+    "max": 100,
+    "outer_max": 500,
+    "damp": 0.8,
+    "damp_min": 0.1,
+    "damp_max": 1
+  },
+  "native30": {
+    "rho": 4.5,
+    "eps": 2e-05,
+    "qty_tol": 0.001,
+    "max": 2500,
+    "outer_max": 70,
+    "power_tol": 0.001,
+    "cop": [
+      6,
+      3,
+      3,
+      6
+    ],
+    "machines_k": [
+      55,
+      65,
+      60,
+      55
+    ],
+    "gamma": 10,
+    "nu": 1,
+    "link": 110,
+    "peak_kw": 0.52,
+    "idle_kw": 0.16,
+    "network_kw": 0.04,
+    "aux_mw": 1,
+    "thermal": 0.12,
+    "cool_floor": 0.3,
+    "cost_scale": 16,
+    "depreciation": 0.8,
+    "revenue": 8,
+    "grid_max_MW": [
+      50,
+      50,
+      28,
+      27
+    ],
+    "outdoor_mean_C": 30,
+    "outdoor_swing_C": 3,
+    "outdoor_phase": 8,
+    "indoor_C": 25,
+    "base_MW": 107,
+    "swing_MW": 23,
+    "phase": 9,
+    "wind_cap": [
+      12,
+      12
+    ],
+    "solar_cap": [
+      20,
+      20
+    ],
+    "wind_cf": 0.6,
+    "wind_amplitude": 0.3,
+    "renew_c2": 0.001,
+    "regularization": 0.002,
+    "guard_MW": 0.00012,
+    "guard_max": 8000
+  },
+  "native33": {
+    "seed": 101,
+    "servers": 2000,
+    "pue": 1.2,
+    "arrive": 70,
+    "variation": 0.3,
+    "ratio": 1.5,
+    "heterogeneity": 0.2,
+    "min_completion": 0.5,
+    "response_min": 120,
+    "idle": 0.1,
+    "peak": 0.4,
+    "capacity": 100
+  },
+  "cpu_per_gpu": 16,
+  "cpu_node_floor": 128,
+  "owner_seed_offset": 817,
+  "launch_rounding": 0.5,
+  "forecast_residual_floor_h": 1
+}

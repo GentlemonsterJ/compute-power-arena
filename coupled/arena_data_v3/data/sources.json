@@ -1,0 +1,31 @@
+{
+  "kestrel": {
+    "raw_filename": "01_Kestrel_GPU_202501.csv",
+    "raw_count": 30004,
+    "raw_sha256": "ddf4e8b7190c5347333b0ace2ffffcbdd36903321828996a6e7d079f5f221477",
+    "selected": 9868,
+    "cpu_levels": 13,
+    "cpu_min": 1.0,
+    "cpu_max": 104.0,
+    "group_levels": 2,
+    "request_levels": 28,
+    "observed_over_limit": 0,
+    "qos_counts": {
+      "normal": 9819,
+      "high": 49
+    }
+  },
+  "alibaba": {
+    "raw_filename": "job_info_df.csv",
+    "raw_count": 466867,
+    "raw_sha256": "113ccee4c28f5c3bbaaca974cd164b9280b7d4c39e53b745443b28eea05e03dd",
+    "selected": 14514,
+    "cpu_levels": 12,
+    "cpu_min": 1.0,
+    "cpu_max": 32.0,
+    "group_levels": 10,
+    "request_levels": null,
+    "observed_over_limit": null,
+    "qos_counts": null
+  }
+}

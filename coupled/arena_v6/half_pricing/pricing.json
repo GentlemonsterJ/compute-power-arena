@@ -1,0 +1,12 @@
+{
+  "channels": {
+    "settle":   {"scaled_sla":true, "disclose":false,"split":false,"retail":false},
+    "informed": {"scaled_sla":true, "disclose":true, "split":false,"retail":false},
+    "split":    {"scaled_sla":true, "disclose":true, "split":true, "retail":false},
+    "full":     {"scaled_sla":true, "disclose":true, "split":true, "retail":true}
+  },
+  "public_reference_aud_gpu_h":1.0,
+  "public_grid_ratios":[0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0,1.1,1.2,1.3,1.4,1.5],
+  "park_service_premium_fraction":0.25,
+  "basis":"Synthetic standard service price from benchmark_v2/configs/services.json. Discrete step=10% of standard, upper endpoint=urgent rate. Park coefficient is an engineering assumption using its existing 25% loading; no minimum winning price."
+}

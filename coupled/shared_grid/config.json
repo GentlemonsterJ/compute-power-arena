@@ -1,0 +1,79 @@
+{
+  "N": 4,
+  "buses": [
+    20,
+    5,
+    33,
+    24
+  ],
+  "ownership": [
+    0.4,
+    0.3,
+    0.2,
+    0.1
+  ],
+  "capacity_weights": [
+    0.28,
+    0.26,
+    0.24,
+    0.22
+  ],
+  "pue": [
+    1.2,
+    1.28,
+    1.33,
+    1.17
+  ],
+  "target": 0.75,
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "datasets": [
+    "kestrel",
+    "alibaba"
+  ],
+  "methods": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "ND"
+  ],
+  "calibration_days": {
+    "kestrel": 7,
+    "alibaba": 32
+  },
+  "capacity_quantiles": {
+    "loose": 0.9,
+    "medium": 0.65,
+    "tight": 0.4
+  },
+  "workers": 18,
+  "tol_mw": 1e-09,
+  "tariff_tolerance": 0.01,
+  "tariff_max": 80,
+  "game": {
+    "window": "holdout",
+    "tiers": [
+      "medium"
+    ],
+    "ask_increment": 0.25,
+    "sell_factor": 0.5,
+    "cheap_quantile": 0.25,
+    "actions": [
+      0,
+      0.5,
+      1
+    ],
+    "tolerance_aud": 0.01,
+    "methods": [
+      "S2",
+      "S4",
+      "ND"
+    ]
+  }
+}

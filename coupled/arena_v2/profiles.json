@@ -1,0 +1,14 @@
+{
+  "classes": ["base", "trade", "flex"],
+  "probabilities": [0.40, 0.40, 0.20],
+  "local_delay_h": {"legacy":24.0, "base":1.0, "trade":4.0, "flex":24.0},
+  "mobile": {"base":false, "trade":true, "flex":"inherit"},
+  "class_stream": 511231,
+  "demand_stream": 819271,
+  "A": [0.25,0.25,0.25,0.25],
+  "B": [0.40,0.30,0.20,0.10],
+  "C": [0.55,0.25,0.15,0.05],
+  "cycle": [[0.40,0.30,0.20,0.10],[0.20,0.40,0.30,0.10],[0.15,0.20,0.40,0.25],[0.30,0.15,0.20,0.35]],
+  "smooth": {"ar1":0.80,"stationary_log_sd":0.20},
+  "source": "Synthetic scenario assumptions. Static ownership weights and same-second alignment follow existing experiments. Dynamic phase is relative to test start."
+}

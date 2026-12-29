@@ -1,0 +1,13 @@
+{
+  "version": "v8.1",
+  "seeds": [101,102,103,104,105],
+  "windows": ["Kestrel W1","Kestrel W2","Alibaba W1","Alibaba W2"],
+  "arms": ["v7_fp","prior","mean64","sequence","receipts","adaptive","network","joint"],
+  "power": {"cold_base":80.0,"local_share_scale":1.0},
+  "memory": {"round_windows":[8,32,128],"hour_windows":[6,24,72],"similar_limit":20,"short_limit":8},
+  "market": {"prior_count":4.0,"lookback":128,"fast_rounds":8,"slow_rounds":64,"fast_hours":6,"slow_hours":24,
+             "weight_floor":0.02,"likelihood_floor":0.001,"receipt_lookback":32,"energy_prior_hours":24,
+             "class_prices":[1.5,1.0,0.7],"class_prior":[0.2,0.5,0.3]},
+  "switch_at":84.0, "snapshot_every":80,
+  "assumptions":"Public GPU ratings and baseline tariffs. Price forecast uses closed intervals only. Synthetic service class mixture is a common prior, never the current private budget. All history parameters fixed before the first V8 replay."
+}

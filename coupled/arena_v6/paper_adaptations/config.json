@@ -1,0 +1,10 @@
+{
+  "seeds":[101,102,103,104,105],
+  "episodes":10, "validation_at":[5,10], "training_seed_stride":104729,
+  "selection":["risk_min","earliest","latest","pass"],
+  "ppo":{"lr":0.0002,"clip":0.2,"gamma":0.97,"gae":0.95,"entropy":0.01,"value":0.5,"epochs":3},
+  "ddpg":{"lr":0.0005,"tau":0.01,"sigma_start":0.2,"sigma_end":0.005,"anneal_steps":100000,"capacity":16384,"passes":2},
+  "hidden":[64,64,64,64], "heads":4, "batch":64, "reward_scale":5.0,
+  "max_gradient_norm":1.0, "channels":"full", "subcontractor":"fp",
+  "model_selection":"fixed_final", "training_tail":72
+}

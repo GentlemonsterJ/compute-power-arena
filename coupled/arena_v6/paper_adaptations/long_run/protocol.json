@@ -1,0 +1,16 @@
+{
+  "seeds": [101,102,103,104,105],
+  "methods": ["mahrl","dron","nfsp"],
+  "prefix_hours": {"kestrel":60,"alibaba":168},
+  "calibration_end_hours": {"kestrel":24,"alibaba":168},
+  "previous_train_counts": {"kestrel":862,"alibaba":971},
+  "training_gpu_counts": {"kestrel":124,"alibaba":4},
+  "min_episodes": 500, "max_episodes": 2000, "every": 10,
+  "patience_validations": 10,
+  "validation_objective": "mean public_margin across four centers, per dataset, method and training seed",
+  "tie_rule": "earliest maximum",
+  "validation_randomness": "freeze the first validation draw stream; no training samples or updates",
+  "source_config": "../config.json",
+  "retained": ["epoch010","validation_best","last"],
+  "rollback_interval": 50
+}

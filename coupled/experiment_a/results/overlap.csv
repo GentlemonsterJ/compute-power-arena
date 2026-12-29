@@ -1,0 +1,27 @@
+window,model,own,count,margin_diff,paid_diff
+Alibaba W1,absent,loss,2.6,0.0,0.0
+Alibaba W1,absent,win,2.25,-15.050264856315597,-15.5375
+Alibaba W1,loss,absent,2.5,0.0,0.0
+Alibaba W1,loss,loss,17.0,0.0,0.0
+Alibaba W1,loss,win,0.4,-0.8794027600347201,-1.0625
+Alibaba W1,win,absent,2.1,11.749193727612138,12.16875
+Alibaba W1,win,loss,1.1,10.046900811181917,10.25
+Alibaba W1,win,win,11.1,0.18274180827875358,0.17624999999999993
+Alibaba W2,loss,loss,6.1,0.0,0.0
+Alibaba W2,win,win,1.05,0.0,0.0
+Kestrel W1,absent,loss,146.55,0.0,0.0
+Kestrel W1,absent,win,72.1,-491.3175294683788,-614.81875
+Kestrel W1,loss,absent,31.15,0.0,0.0
+Kestrel W1,loss,loss,170.2,0.0,0.0
+Kestrel W1,loss,win,15.75,-85.20553448861014,-107.595
+Kestrel W1,win,absent,35.2,204.25064708434496,245.15625
+Kestrel W1,win,loss,108.0,331.2092573238914,447.78249999999997
+Kestrel W1,win,win,35.15,-58.43076195880633,-69.7075
+Kestrel W2,absent,loss,184.0,0.0,0.0
+Kestrel W2,absent,win,51.1,-195.67422659750352,-215.56
+Kestrel W2,loss,absent,3.5,0.0,0.0
+Kestrel W2,loss,loss,266.15,0.0,0.0
+Kestrel W2,loss,win,18.1,-56.844903712232544,-64.11625000000001
+Kestrel W2,win,absent,3.65,8.5088529801637,9.375
+Kestrel W2,win,loss,193.8,464.3472216310123,545.2787500000001
+Kestrel W2,win,win,66.4,-87.84136742178853,-89.85

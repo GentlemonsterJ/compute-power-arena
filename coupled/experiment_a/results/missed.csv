@@ -1,0 +1,6 @@
+window,reason_model,count,lost_direct
+Alibaba W1,no_slot,2.25,15.050264856315597
+Kestrel W1,no_slot,71.4,486.2360316154959
+Kestrel W1,reserve_or_quota,0.7,5.081497852882849
+Kestrel W2,no_slot,50.95,195.47223210256766
+Kestrel W2,reserve_or_quota,0.15,0.20199449493586305

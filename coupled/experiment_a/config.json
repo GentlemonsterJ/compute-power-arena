@@ -1,0 +1,10 @@
+{
+ "arms":["model","own","prior","flat30","park","fp","ewa"],
+ "schedule":"All four sites commit to their pre-bid minimum break-even feasible slot.",
+ "opponents":["park","fp","ewa"],
+ "step_cents":10, "flat":0.30, "seeds":[101,102,103,104,105],
+ "primary":"model - own, per focal operator, profit including 192 hours tail. Rotate the four positions equally within each seed.",
+ "secondary":["prior","flat30","park","fp","ewa"],
+ "ablation":"Only the input to the rival-price estimator changes. own keeps prices of own wins, prior sends no price records. Commitments, own receipts, electricity and roster remain available.",
+ "single_step":"At each focal model quote compute own, prior, flat30 and Park shadows before clearing. The offline referee scores all on the same rivals and fixed slot using tie probabilities and the estimated net excluding avoided_bill."
+}

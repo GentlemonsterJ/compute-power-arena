@@ -1,0 +1,15 @@
+{
+ "stages": ["A","B","C","D","E","F"],
+ "seeds":[101,102,103,104,105],
+ "ticks_cents":[10,5,2,1],
+ "min_cents":10, "max_cents":150,
+ "min_step_prior":"fixed 15 anchors as in V8",
+ "memory_rounds":128, "f_tick_cents":10,
+ "opportunity":{"prior_aud_per_gpu_h":0.02,"prior_duration_h":1.0,"prior_cards":1.0},
+ "service_grid":"V8 public tariffs, SLA and hidden budgets",
+ "opponent_start_prior_fraction":0.5,
+ "opponent_start_max_records":20,
+ "forecast_horizon_quarters":96,
+ "f_arms":["park","ewa","fp","mahrl","dron","nfsp","llm","model"],
+ "notes":"D dataset. 24 h warm-up, 168 h arrivals and 192 h tail. All price resolutions paired. F compares pretrained actions on the shared native 15-price grid."
+}

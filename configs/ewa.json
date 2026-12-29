@@ -1,0 +1,23 @@
+{
+  "version": "ewa-seller-v1",
+  "model": "EWA Seller (Adapted)",
+  "rho": 0.9, "phi": 0.8, "initial_attraction": 10.0, "initial_experience": 0.0,
+  "coefficients": [0.1,0.2,0.3,0.4,0.5,0.6,0.7,0.8,0.9,1.0],
+  "deltas": [0.0,0.1,0.3,0.5],
+  "lambda_initial": 0.01,
+  "validation": {
+    "lambda_grid": [0.001,0.003,0.01,0.03,0.1,1.0],
+    "window_start_fraction": 0.1,
+    "window_end_fraction": 0.2,
+    "seeds": [201,202,203,204],
+    "max_saturated_share": 0.05,
+    "saturation": 0.99,
+    "roles": ["R0","G0","ALL"],
+    "criterion": "mean per-seller realized benefit on bids submitted and resolved inside validation, equal role weights, delta=0; reject excessive saturation; smaller lambda breaks ties"
+  },
+  "baseline": "results/five_metrics",
+  "out": "results/ewa",
+  "decision_clock": "eligible auction, gain > 0",
+  "feedback_clock": "loss immediately, win at completion or fixed cutoff",
+  "log_stride": 1
+}

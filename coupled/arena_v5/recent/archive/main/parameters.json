@@ -1,0 +1,73 @@
+{
+  "source": "V5 equal/risk, D",
+  "grid": [
+    0.02,
+    0.04,
+    0.06,
+    0.08,
+    0.1,
+    0.14,
+    0.2,
+    0.3
+  ],
+  "ewa": {
+    "rho": 0.9,
+    "phi": 0.8,
+    "a0": 10.0,
+    "lam": 1.0
+  },
+  "park": {
+    "base_aud_per_mwh": 75,
+    "idle_markup": 0.25,
+    "full_load_uplift": 1.0
+  },
+  "fp": {
+    "rounds": 2000,
+    "bids": [
+      0.8,
+      0.9,
+      1.0,
+      1.1
+    ],
+    "costs": [
+      0.2,
+      0.4,
+      0.6,
+      0.8,
+      1.0
+    ],
+    "reserve": [
+      0.5,
+      1.5
+    ]
+  },
+  "prior_costs": [
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6
+  ],
+  "main": [
+    "markup",
+    "cost",
+    "park",
+    "ewa",
+    "fp"
+  ],
+  "rotate": [
+    "park",
+    "ewa",
+    "fp"
+  ],
+  "diagnostics": [
+    "common_cost",
+    "common_markup",
+    "common_park",
+    "common_fp",
+    "uniform",
+    "solo_fp",
+    "park_idle",
+    "prior_fp"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+    "seeds":[101,102,103,104,105],
+    "windows":{"kestrel":[288,552],"alibaba":[1320,2160]},
+    "h":168,"warm":24,"tail":192,"demand_stream":913026,"load_target":0.75,
+    "ref":"v26",
+    "arms":{
+      "A":{"time":"original","min":0,"max":null,"capacity":"fixed","name":"原时序全量"},
+      "B":{"time":"uniform","min":0,"max":null,"capacity":"fixed","name":"只打散时间"},
+      "C":{"time":"original","min":300,"max":86400,"capacity":"fixed","name":"只筛 5 分钟至 24 小时"},
+      "D":{"time":"uniform","min":300,"max":86400,"capacity":"fixed","name":"打散并筛 5 分钟至 24 小时"},
+      "E":{"time":"uniform","min":300,"max":null,"capacity":"fixed","name":"打散后只去极短单"},
+      "F":{"time":"uniform","min":0,"max":86400,"capacity":"fixed","name":"打散后只去极长单"},
+      "G":{"time":"uniform","min":900,"max":86400,"capacity":"fixed","name":"打散并筛 15 分钟至 24 小时"},
+      "H":{"time":"uniform","min":300,"max":86400,"capacity":"target","name":"D 按窗重算 GPU"},
+      "I":{"time":"uniform","min":0,"max":null,"capacity":"target","name":"B 按窗重算 GPU"},
+      "J":{"time":"uniform","min":300,"max":172800,"capacity":"fixed","name":"打散并筛 5 分钟至 48 小时"}
+    }
+}

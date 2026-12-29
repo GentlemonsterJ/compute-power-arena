@@ -1,0 +1,78 @@
+{
+  "windows": {
+    "kestrel": [
+      288,
+      552
+    ],
+    "alibaba": [
+      1320,
+      2160
+    ]
+  },
+  "seeds": [
+    101,
+    102,
+    103,
+    104,
+    105
+  ],
+  "hours": 168,
+  "tail": 192,
+  "warm": 24,
+  "review_minutes": 60,
+  "price_candidate_minutes": 15,
+  "overrun_extension_h": 1,
+  "forecast_h": 24,
+  "rescue_grace_h": 4,
+  "auction_cost": 0.01,
+  "tick_aud_per_gpu_h": 0.0001,
+  "tie_decimals_aud": 9,
+  "markup": 0.25,
+  "prior_trials": 4,
+  "prior_success": 0.5,
+  "prior_price": 0.08,
+  "delivery_hazard": 0.05,
+  "opportunity_aud_per_hour": 0.02,
+  "max_offer_price": 0.3,
+  "public_prices": true,
+  "public_start": true,
+  "buses": [
+    20,
+    5,
+    33,
+    24
+  ],
+  "cpu_floor": 128,
+  "cpu_per_card": 16,
+  "network_mbps": [
+    1200,
+    950,
+    1100,
+    750
+  ],
+  "rtt_s": [
+    0.035,
+    0.04,
+    0.035,
+    0.05
+  ],
+  "transfer_per_gb": [
+    0.0165,
+    0.0135,
+    0.012,
+    0.018
+  ],
+  "protect_promises": true,
+  "deadline_q": 0,
+  "credit_cap": 0.0,
+  "credit_hours": 4.0,
+  "booking_mode": "firm",
+  "route_rule": "legacy",
+  "risk_mode": "point",
+  "signal": "live",
+  "policy": "markup",
+  "fee_factor": 1.0,
+  "auction_factor": 1.0,
+  "penalty_factor": 1.0,
+  "expose_prior": false
+}

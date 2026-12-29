@@ -1,0 +1,13 @@
+{
+  "stages": {
+    "control": [], "reserve": ["reserve"], "quota": ["quota"], "batch": ["batch"],
+    "rq": ["reserve", "quota"], "rb": ["reserve", "batch"], "qb": ["quota", "batch"],
+    "full": ["reserve", "quota", "batch"]
+  },
+  "block_h": 4,
+  "keep_fraction": 0.25,
+  "batch_limit": 6,
+  "batch_min_gain": 1e-7,
+  "pricing": ["markup", "park", "ewa", "fp"],
+  "rotate": ["fp", "markup"]
+}

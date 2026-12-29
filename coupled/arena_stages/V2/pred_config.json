@@ -1,0 +1,10 @@
+{
+  "kestrel":{"validation":[96,192],"freeze":264,"evaluation_offsets":[288,552],"original_hours":168},
+  "alibaba":{"validation":[336,1080],"freeze":1296,"evaluation_offsets":[1320,2160],"original_hours":336},
+  "hours":48, "warm_hours":24, "report_delay_s":86400, "history_size":4096, "min_global":32, "min_cond":16,
+  "knn_size":64, "quantiles":[0.50,0.85,0.95], "candidate_point":["hist","med","p95","nocap","condcap","cond","cond50","knn","knn85","knnmean"],
+  "score_weights":{"relative_mae":0.35,"relative_rmse":0.15,"abs_log_work_ratio":0.25,"mean_abs_calibration_gap":0.25,"fold_sd":0.25},
+  "cpu_bins":[1,4,8,16,32,64,128],"distance_weights":{"cpu_log2":1,"group_mismatch":4,"cyclic_hour":0.5,"request_log2":2},
+  "cold_fallback_h":1,"spot_prior_median_h":1,"cap_h":24,
+  "real_duration_bins_h":[1,6,24,72],"cold_eval_h":[1,6,24,48]
+}
